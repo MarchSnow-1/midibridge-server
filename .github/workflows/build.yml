@@ -258,7 +258,7 @@ jobs:
           name: CHANGELOG.md
 
       - name: Upload Release Asset
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
         with:
           # 产物是裸二进制，Windows 带 .exe 其他平台无后缀
           # release 页面直接给出可执行文件本身，首次运行自动生成 data/config.json，因此不再附带 zip 与空目录
